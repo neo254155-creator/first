@@ -1,0 +1,9 @@
+
+# Local build output and configuration
+/target/
+/build/
+/bin/
+*.class
+*.log
+.env
+.env.*
